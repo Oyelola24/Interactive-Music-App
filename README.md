@@ -126,3 +126,4 @@ If you encounter any issues or have questions, please:
 ---
 
 **Enjoy your music with VibeTunes! 🎶**
+
